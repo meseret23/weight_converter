@@ -1,0 +1,29 @@
+body{
+    background: linear-gradient(to left top, yellow, lightblue, yellow);
+
+}
+.container
+{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh
+
+}
+.box
+{
+    width:500px;
+    height:300px;
+    background-color: beige;
+    border-radius: 15px;
+    color:rgb(10, 128, 122);
+    
+}
+
+input{
+    margin-bottom: 50px;
+    border-radius: 5px;
+    height:30px;
+    border:none;
+
+}
